@@ -2,11 +2,7 @@
 
 import os
 
-REVIEW = (
-    "★★★★☆ Great human: feeds me, walks me, throws the ball. "
-    "Docked one star for pretending the vacuum isn't a monster "
-    "and for 'five more minutes' meaning an hour."
-)
+REVIEW = "★★★★☆ Great human. Throws the ball, shares his fries, cries into my fur. Docked one star: still pretends the vacuum isn't a monster."
 MAX_CHARS = 199
 
 
